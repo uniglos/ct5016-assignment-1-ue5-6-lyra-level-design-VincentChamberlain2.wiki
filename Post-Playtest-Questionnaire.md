@@ -1,0 +1,5 @@
+After the playtest session, I had the playtesters fill out a questionnaire on google forms to provide feedback, gathering 16-26 responses on each question - plenty of data for me to work with.
+
+For the most part, the feedback was largely positive, with the cover, high ground and overall layout of the level being popular among most players. 84.6% of players said that they had fun playing the level and 92.3% enjoyed the underground theme of the level.
+
+However, there were some criticisms. The amount and variety of weapon pickups was controversial, with 53.8% of players claiming there were too little, whereas 42.3% claimed there were a good amount. Other areas that require some improvement include the interior of buildings, access to the middle capture point and better means of movement across the level (Could be fixed by increasing the player's sprint speed or adding more teleporters).
