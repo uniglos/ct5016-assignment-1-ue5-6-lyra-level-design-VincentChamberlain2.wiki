@@ -1,0 +1,3 @@
+<img width="2089" height="844" alt="image" src="https://github.com/user-attachments/assets/73b88093-3c3c-4cbd-8490-d010da5b7074" />
+<img width="1515" height="1190" alt="image" src="https://github.com/user-attachments/assets/0227511f-e16a-4c90-846c-e55159ed3a8d" />
+Shown above is a bird's eye view of my level (named Volcanic Cave) inside the Unreal Engine 5 editor. I have attempted to keep it as true to my node map as possible whilst making some minor changes which I found improved the user experience whilst testing the game with AI, such as splitting the elevated bridge into 2 parts and creating a platform against one of the walls to add more verticality to the level, making gameplay more interesting.
