@@ -8,4 +8,7 @@ For the most part, the feedback was largely positive, with the cover, high groun
 
 However, there were some criticisms. The amount and variety of weapon pickups was controversial, with 53.8% of players claiming there were too little, whereas 42.3% claimed there were a good amount. Other areas that require some improvement include the interior of buildings, access to the middle capture point and better means of movement across the level (Could be fixed by increasing the player's sprint speed or adding more teleporters).
 
+<img width="786" height="332" alt="image" src="https://github.com/user-attachments/assets/fa937e1f-9cd1-46dd-b226-63c3dbba9b0f" />
+
+
 There are also some smaller improvements that could be made e.g. improving the lighting, giving the lava a script to deal damage to or kill the player upon touching it and creating a moving part of the level such as raising lava or terrain - all of which would significantly improve the player's experience.
