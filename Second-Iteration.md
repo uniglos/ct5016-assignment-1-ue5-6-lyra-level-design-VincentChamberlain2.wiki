@@ -6,3 +6,6 @@ The number of weapon spawns was a common complaint in the feedback, so I made su
 One of the major criticisms of the level was how difficult it is to get around and players were resorting to having to dash everywhere which they found annoying. To fix this, I created a new blueprint and recycled nodes from existing blueprints within lyra to create a sprint function, replacing the dash ability.
 <img width="1546" height="808" alt="image" src="https://github.com/user-attachments/assets/69066cd3-7ca4-4b67-9bcd-9e926e139284" />
 Now that players can sprint, they will be able to traverse the level much quicker and eliminate the need to constantly dash.
+Another change that I have made was to the spawn areas. Testers disliked how the players had to jump down from a high place after spawning in, so I instead created a one-way portal at the players' spawn so that they will immediately teleport to the ground upon entrance. I made this portal one-way to prevent enemy players entering the opposing team's spawn area and killing players as soon as they spawn in - a problem that is important to solve.
+<img width="1827" height="610" alt="image" src="https://github.com/user-attachments/assets/2e2492df-e9a6-4d4d-a893-f62e48d022ab" />
+ 
