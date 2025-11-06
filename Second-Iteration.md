@@ -8,4 +8,5 @@ One of the major criticisms of the level was how difficult it is to get around a
 Now that players can sprint, they will be able to traverse the level much quicker and eliminate the need to constantly dash.
 Another change that I have made was to the spawn areas. Testers disliked how the players had to jump down from a high place after spawning in, so I instead created a one-way portal at the players' spawn so that they will immediately teleport to the ground upon entrance. I made this portal one-way to prevent enemy players entering the opposing team's spawn area and killing players as soon as they spawn in - a problem that is important to solve.
 <img width="1827" height="610" alt="image" src="https://github.com/user-attachments/assets/2e2492df-e9a6-4d4d-a893-f62e48d022ab" />
- 
+Smaller changes I made include replacing the bounce pads inside the blue side buildings with stairs, since many testers had difficulty using the bounce pads inside such a small space.
+<img width="1016" height="743" alt="image" src="https://github.com/user-attachments/assets/1c8849f4-8414-4bf4-aafa-f3889b6bfc78" />
