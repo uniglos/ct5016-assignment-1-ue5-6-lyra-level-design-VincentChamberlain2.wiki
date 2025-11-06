@@ -1,0 +1,3 @@
+After receiving feedback from the first playtest, I had plenty of ideas of how to improve my level. One of the first improvements I made was I turned part of the geometry of the map near the middle capture point hollow and adjusted the adjacent stepping stones.
+<img width="1638" height="516" alt="image" src="https://github.com/user-attachments/assets/a2e66a8d-b649-4b01-80ff-7caf02f82038" />
+This accomplishes the request for better navigation at the side of the map, giving the players more choices of how they can explore. Alongside this and raising the platform of the middle capture point, it gives more importance to this point by changing the geometry around it and making it the centrepiece of the level. I also added some ramps to help players reach the point easily.
