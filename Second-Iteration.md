@@ -10,3 +10,6 @@ Another change that I have made was to the spawn areas. Testers disliked how the
 <img width="1827" height="610" alt="image" src="https://github.com/user-attachments/assets/2e2492df-e9a6-4d4d-a893-f62e48d022ab" />
 Smaller changes I made include replacing the bounce pads inside the blue side buildings with stairs, since many testers had difficulty using the bounce pads inside such a small space.
 <img width="1016" height="743" alt="image" src="https://github.com/user-attachments/assets/1c8849f4-8414-4bf4-aafa-f3889b6bfc78" />
+One more change I created using blueprints was a rising and falling lava river, which moves between two points on the Z axis over 20 seconds. This simple addition adds significant character to the level and makes it stand out.
+<img width="1009" height="737" alt="image" src="https://github.com/user-attachments/assets/ce9b02ed-b0b6-4557-a347-190fc64e47fc" />
+<img width="876" height="756" alt="image" src="https://github.com/user-attachments/assets/bfa7c6cd-3bab-4c3d-99b7-51522c4bd51b" />
