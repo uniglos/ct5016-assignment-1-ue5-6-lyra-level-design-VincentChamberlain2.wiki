@@ -1,1 +1,1 @@
-a
+The first change I made to this iteration of the level was increasing the sprint speed from 1.5x to 1.75x since this was a significant talking point of the second playtest. This increase in speed should prevent players from feeling frustrated by being unable to get from one side of the level to the other in a short time.
