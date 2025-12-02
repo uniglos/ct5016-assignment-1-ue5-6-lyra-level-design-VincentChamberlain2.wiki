@@ -29,3 +29,5 @@ I added new jump pads by the new rising rock platform to help climb on top of it
 I added a new window to the hanging shipping container at its back wall so that players on the rising rock platform will be able to ambush players hiding inside.
 
 <img width="801" height="233" alt="image" src="https://github.com/user-attachments/assets/e63156b2-57e2-4a7c-a183-43a7d3141c99" />
+
+When changing the geometry and walls of the level earlier, many weapon and health pickups were covered up, so I have scattered some more across the level to make up for this.
