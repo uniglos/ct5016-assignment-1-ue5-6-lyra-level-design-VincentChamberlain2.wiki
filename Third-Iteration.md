@@ -9,3 +9,7 @@ Players complained about the lava not killing the player in the first playtest a
 Some more changes I made to the level include hanging platforms at the side of the map which connect to the rooftops of buildings, allowing players to use their jumping skills to reach the high ground through an alternative route. This also adds more complexity to the side of the level, which previously was rather barren.
 
 <img width="1155" height="469" alt="image" src="https://github.com/user-attachments/assets/eb2a76a9-6ff1-451b-bc60-b8d44b0daea3" />
+
+I created a tunnel underneath the middle capture point to help players quickly traverse to the other side of the level. However, lava is able to rise into this tunnel, so players must be cautious when using this path.
+
+<img width="1146" height="690" alt="image" src="https://github.com/user-attachments/assets/b57df44b-8ad8-4769-b575-ef9c28fce9ea" />
