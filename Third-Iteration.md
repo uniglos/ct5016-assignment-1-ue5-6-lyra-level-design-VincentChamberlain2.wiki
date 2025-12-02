@@ -13,3 +13,8 @@ Some more changes I made to the level include hanging platforms at the side of t
 I created a tunnel underneath the middle capture point to help players quickly traverse to the other side of the level. However, lava is able to rise into this tunnel, so players must be cautious when using this path. There is also a hole leading into the tunnel on the capture point which is a hazard to make combat in this area more exciting.
 
 <img width="1146" height="690" alt="image" src="https://github.com/user-attachments/assets/b57df44b-8ad8-4769-b575-ef9c28fce9ea" />
+
+I added some holes to the bridge too to make more hazards and make the level more interesting.
+
+<img width="956" height="654" alt="image" src="https://github.com/user-attachments/assets/f3699f38-40aa-49ab-bbaa-dd6c55839c1b" />
+
