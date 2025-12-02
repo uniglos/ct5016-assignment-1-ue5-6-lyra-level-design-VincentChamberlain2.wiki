@@ -18,3 +18,6 @@ I added some holes to the bridge too to make more hazards and make the level mor
 
 <img width="956" height="654" alt="image" src="https://github.com/user-attachments/assets/f3699f38-40aa-49ab-bbaa-dd6c55839c1b" />
 
+On the opposite side of the level I created a rising and falling piece of rock that can be stood on to reach the high ground using the same blueprint I used for the lava river.
+
+<img width="749" height="467" alt="image" src="https://github.com/user-attachments/assets/ae083dff-f4e1-4728-9053-9c4f6a0a2521" />
