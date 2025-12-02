@@ -21,3 +21,8 @@ I added some holes to the bridge too to make more hazards and make the level mor
 On the opposite side of the level I created a rising and falling piece of rock that can be stood on to reach the high ground using the same blueprint I used for the lava river.
 
 <img width="749" height="467" alt="image" src="https://github.com/user-attachments/assets/ae083dff-f4e1-4728-9053-9c4f6a0a2521" />
+
+I added new jump pads by the new rising rock platform to help climb on top of it and also adjusted the metal bars at the top of the level.
+
+<img width="913" height="516" alt="image" src="https://github.com/user-attachments/assets/8880824e-d3ad-4685-a96f-135606594f69" />
+
