@@ -5,3 +5,7 @@ The next few changes I made involved drastically changing the geometry of the le
 
 Players complained about the lava not killing the player in the first playtest and I did not have time to make this work alongside the rising lava in time for the second playtest, but I have now been able to get it to work correctly.
 <img width="1151" height="574" alt="image" src="https://github.com/user-attachments/assets/5d3efd9c-195e-49dd-884b-baadea59d536" />
+
+Some more changes I made to the level include hanging platforms at the side of the map which connect to the rooftops of buildings, allowing players to use their jumping skills to reach the high ground through an alternative route. This also adds more complexity to the side of the level - something players requested more of.
+
+<img width="1155" height="469" alt="image" src="https://github.com/user-attachments/assets/eb2a76a9-6ff1-451b-bc60-b8d44b0daea3" />
