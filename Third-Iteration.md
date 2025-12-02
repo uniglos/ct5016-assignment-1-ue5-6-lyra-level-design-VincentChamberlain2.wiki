@@ -2,3 +2,6 @@ The first change I made to this iteration of the level was increasing the sprint
 
 The next few changes I made involved drastically changing the geometry of the level. I did this by moving the outer capture points towards the centre of the level slightly and slanting the walls on each side of these capture points. This gives the level a more interesting shape whilst also helping funnel players towards the centre of the level after spawning in, giving them a better sense of direction and prevent them from getting lost. I also created a large coloured crystal in the middle of each outer capture point to further highlight to the player where they need to go and which side of the level they are on (blue or red).
 <img width="983" height="681" alt="image" src="https://github.com/user-attachments/assets/c25f7781-389f-4a0f-9c95-fab996c5c7f7" />
+
+Players complained about the lava not killing the player in the first playtest and I did not have time to make this work alongside the rising lava in time for the second playtest, but I have now been able to get it to work correctly.
+<img width="1151" height="574" alt="image" src="https://github.com/user-attachments/assets/5d3efd9c-195e-49dd-884b-baadea59d536" />
