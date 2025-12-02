@@ -31,3 +31,5 @@ I added a new window to the hanging shipping container at its back wall so that 
 <img width="801" height="233" alt="image" src="https://github.com/user-attachments/assets/e63156b2-57e2-4a7c-a183-43a7d3141c99" />
 
 When changing the geometry and walls of the level earlier, many weapon and health pickups were covered up, so I have scattered some more across the level to make up for this.
+
+<img width="588" height="479" alt="image" src="https://github.com/user-attachments/assets/f0826892-343d-4b84-a39f-bb96b3f9c205" />
