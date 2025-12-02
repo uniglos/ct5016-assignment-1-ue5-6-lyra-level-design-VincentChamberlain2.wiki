@@ -26,3 +26,4 @@ I added new jump pads by the new rising rock platform to help climb on top of it
 
 <img width="913" height="516" alt="image" src="https://github.com/user-attachments/assets/8880824e-d3ad-4685-a96f-135606594f69" />
 
+I added a new window to the hanging shipping container at its back wall so that players on the rising rock platform will be able to ambush players hiding inside.
