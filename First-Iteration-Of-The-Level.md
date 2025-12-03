@@ -5,3 +5,5 @@ Shown above is a bird's eye view of my level (named Volcanic Cave) inside the Un
 I have made sure to add plenty of cover for the players, which is necessary given the relatively open structure of the level, whilst ensuring there isn't too much that the player would easily get lost. The placement of cover and buildings on each side of the level is largely symmetrical to ensure a fair gameplay experience for both teams.
 
 One half of the level features castle like buildings and the other features shipping containers and more modern buildings - a feature I included to help players discern which side of the level they are on. This is made even more obvious through the use of decorative red and blue crystals to represent the side of the level that the red and blue teams spawn on respectively. I also gave these crystals an emissive material which allows them to double as a light source.
+
+The level has plenty of open room which will help prevent the player from getting lost and meeting any dead ends, which could negatively impact the player's experience.
