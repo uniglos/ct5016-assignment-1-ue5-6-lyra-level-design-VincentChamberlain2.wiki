@@ -12,4 +12,6 @@ Apex Legends - [https://apexlegends.fandom.com/wiki/Lava_](https://apexlegends.f
 
 YouTube Tutorials
 
-Sprinting - 
+Sprinting - www.youtube.com/watch?v=bLgoWdrjhNQ&feature=youtu.be
+
+Kill Volume - 
