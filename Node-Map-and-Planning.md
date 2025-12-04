@@ -1,6 +1,6 @@
 Firstly, I created a very basic node map for my level. At this point in time I was still undecided in what the theme of my level would be but I had an idea for the general shape. This node map is shown below.
 <img width="1818" height="1027" alt="level node design" src="https://github.com/user-attachments/assets/32950271-d462-4b8f-b6d7-16154badf384" />
-After receiving feedback for this node map, it was apparent that it had flaws. Its' hexagonal shape was too generic and boring, so I decided to redesign it from the ground up whilst also deciding on the theme: a volcanic cave featuring a lava river in the centre. The new node map and a mood board for the level theme is shown below.
+After receiving feedback for this node map, it was apparent that it had flaws. Its' hexagonal shape was too generic and boring, so I decided to redesign it from the ground up using draw.io whilst also deciding on the theme: a volcanic cave featuring a lava river in the centre. The new node map and a mood board for the level theme is shown below.
 <img width="1147" height="891" alt="volcanic cave node map drawio" src="https://github.com/user-attachments/assets/7dc2b768-4d2d-449b-9791-675949d6c093" />
 <img width="1328" height="744" alt="image" src="https://github.com/user-attachments/assets/6c61b529-1bea-46cf-969d-ff3776f4b8d3" />
 
